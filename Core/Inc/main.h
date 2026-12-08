@@ -57,10 +57,10 @@ void Error_Handler(void);
 /* USER CODE END EFP */
 
 /* Private defines -----------------------------------------------------------*/
-#define green_led_Pin GPIO_PIN_0
-#define green_led_GPIO_Port GPIOB
-#define red_led_Pin GPIO_PIN_1
-#define red_led_GPIO_Port GPIOB
+#define pushbutton_Pin GPIO_PIN_13
+#define pushbutton_GPIO_Port GPIOC
+#define alert_led_Pin GPIO_PIN_2
+#define alert_led_GPIO_Port GPIOB
 #define buzzer_Pin GPIO_PIN_10
 #define buzzer_GPIO_Port GPIOB
 #define TMS_Pin GPIO_PIN_13
